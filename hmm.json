@@ -1,10 +1,15 @@
 {
   "dependencies": [
     {
+      "name": "native-desktop",
+      "type": "haxelib",      
+      "version": null
+    },
+    {
       "name": "crossbyte",
       "type": "haxelib",
       "version": null
-    }
+    },
     {
       "name": "json2object",
       "type": "haxelib",
@@ -33,7 +38,7 @@
     {
       "name": "flixel-ui",
       "type": "haxelib",
-      "version": "2.6.3"
+      "version": "2.4.0"
     },
     {
       "name": "flxanimate",
