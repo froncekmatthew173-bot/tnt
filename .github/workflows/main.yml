@@ -49,7 +49,7 @@ jobs:
           haxelib install native-desktop --quiet || true
 
       - name: Windows Native Opus Libraries
-        if: matrix.os == 'windows-2022'
+        if: matrix.os == 'windows-latest'
         uses: msys2/setup-msys2@v2
         with:
           update: true
@@ -105,7 +105,7 @@ jobs:
           grep -R "grig.audio" . 2>/dev/null || true
 
       - name: Windows Opus Diagnostics
-        if: matrix.os == 'windows-2022'
+        if: matrix.os == 'windows-latest'
         shell: pwsh
         run: |
           Write-Host "===== OPUS LIBRARIES ====="
@@ -124,7 +124,7 @@ jobs:
         run: haxelib run lime build ${{ matrix.buildArgs }}
 
       - name: Fix RC2104 FNF Error
-        if: matrix.os == 'windows-2022'
+        if: matrix.os == 'windows-latest'
         shell: bash
         run: |
           if [ -f export/debug/windows/obj/ApplicationMain.rc ]; then
