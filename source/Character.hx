@@ -486,7 +486,54 @@ class Character extends FlxNestedSkewSprite
 				playAnim('idle');
 				posOffsets = [-140, 0];
 				camOffsets = [500, 300];
+			case 'expie':
+				frames = Paths.getSparrowAtlas("characters/EPIE");
+			 	animation.addByPrefix('idle', 'BF idle dance', 24, false);
+				animation.addByPrefix('singUP', 'BF NOTE UP0');
+				animation.addByPrefix('singLEFT', 'BF NOTE LEFT0');
+				animation.addByPrefix('singRIGHT', 'BF NOTE RIGHT0');
+				animation.addByPrefix('singDOWN', 'BF NOTE DOWN0');
+				animation.addByPrefix('singUPmiss', 'BF NOTE UP MISS');
+				animation.addByPrefix('singLEFTmiss', 'BF NOTE LEFT MISS');
+				animation.addByPrefix('singRIGHTmiss', 'BF NOTE RIGHT MISS');
+				animation.addByPrefix('singDOWNmiss', 'BF NOTE DOWN MISS');
+				animation.addByPrefix('singSPACE', 'BF NOTE SPACE');
+				animation.addByPrefix('singUPspam', 'BF NOTE UPSPAM');
+				animation.addByPrefix('singLEFTspam', 'BF NOTE LEFTSPAM');
+				animation.addByPrefix('singRIGHTspam', 'BF NOTE RIGHTSPAM');
+				animation.addByPrefix('singDOWNspam', 'BF NOTE DOWNSPAM');
+				animation.addByPrefix('hey', 'BF pose');
+				animation.addByPrefix('attack', 'boyfriend attack');
+				animation.addByPrefix('hit', 'BF hit');
+				animation.addByPrefix('dodge', 'boyfriend dodge');
+				animation.addByPrefix('scared', 'BF idle shaking', true);
 
+				addOffset('idle', -5);
+				addOffset("singUP", -45, 39);
+				addOffset("singRIGHT", -29, -9);
+				addOffset("singLEFT", 2, -1);
+				addOffset("singDOWN", -8, 43);
+				addOffset("singUPmiss", -44, 65);
+				addOffset("singRIGHTmiss", -28, 11);
+				addOffset("singLEFTmiss", 1, 30);
+				addOffset("singDOWNmiss", -7, -37);
+				addOffset("singSPACE", -21, 66);
+				addOffset("singUPspam", -21, 66);
+				addOffset("singRIGHTspam", -51, 9);
+				addOffset("singLEFTspam", -5, 6);
+				addOffset("singDOWNspam", -20, -51);
+				addOffset("attack", 0, 0);
+				addOffset("hey", -11, 7);
+				addOffset('scared', -17, -5);
+				addOffset('dodge', -1, -12);
+				addOffset('hit', 17, 41);
+
+				playAnim('idle');
+
+				camOffsets = [0, 0];
+				posOffsets = [0, 0];
+
+				initFacing = FlxObject.LEFT;
 			case 'bf':
 				frames = Paths.getSparrowAtlas("characters/bf2");
 			 	animation.addByPrefix('idle', 'BF idle dance', 24, false);
